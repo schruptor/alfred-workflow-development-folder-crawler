@@ -1,0 +1,37 @@
+{
+  "editor_command": "phpstorm '{path}'",
+  "roots": [
+    {
+      "name": "BINARYTEC",
+      "path": "~/code/binarytec",
+      "emoji": "🧑‍💻"
+    },
+    {
+      "name": "schruptor.dev",
+      "path": "~/code/schruptor",
+      "emoji": "🚀"
+    }
+  ],
+  "modifier_actions": {
+    "alt": {
+      "label": "Terminal",
+      "subtitle": "Open project in Terminal.app",
+      "command": "open -a Terminal '{path}'"
+    },
+    "ctrl": {
+      "label": "Copy Path",
+      "subtitle": "Copy absolute path to clipboard",
+      "command": "printf %s {path_q} | pbcopy"
+    },
+    "shift": {
+      "label": "Reveal",
+      "subtitle": "Reveal project in Finder",
+      "command": "open -R '{path}'"
+    },
+    "cmd": {
+      "label": "Zed",
+      "subtitle": "Open project in Zed",
+      "command": "open -a Zed '{path}'"
+    }
+  }
+}
